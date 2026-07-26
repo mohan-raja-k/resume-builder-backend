@@ -19,5 +19,8 @@ public class ProfessionalSummaryService {
     {
         return psr.findAll();
     }
+    public ProfessionalSummaryModel findByUserId(Long userId) {
+        return psr.findByUser_Id(userId);
+    }
 
 }

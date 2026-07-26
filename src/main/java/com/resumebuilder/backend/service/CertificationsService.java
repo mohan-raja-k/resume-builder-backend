@@ -20,4 +20,7 @@ public class CertificationsService {
     {
         return cfr.findAll();
     }
+    public List<CertificationModel> findByUserId(Long userId) {
+        return cfr.findByUser_Id(userId);
+    }
 }

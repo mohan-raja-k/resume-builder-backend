@@ -22,6 +22,10 @@ public class CertificationsController {
     public List<CertificationModel> getAll() {
         return cs.findAll();
     }
+    @GetMapping({"/user/{userId}"})
+    public List<CertificationModel> getByUserId(@PathVariable Long userId) {
+        return cs.findByUserId(userId);
+    }
 }
 
 /*eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJ0ZXN0QGV4YW1wbGUuY29tIiwiaWF0IjoxNzg0NzcxMjkzLCJleHAiOjE3ODQ4NTc2OTN9.O0kNLS1tIbfUoz8DV4Kk924kydejyn7NiZpXqgHCuiazC3jUEQp24W3PDVOuTrabHyqyJXkHEEfSgLtKhhG7zA*/

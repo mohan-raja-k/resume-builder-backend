@@ -22,4 +22,8 @@ public class WorkExperienceController {
     public List<WorkExperienceModel> getAll() {
         return wes.findAll();
     }
+    @GetMapping({"/user/{userId}"})
+    public List<WorkExperienceModel> getByUserId(@PathVariable Long userId) {
+        return wes.findByUserId(userId);
+    }
 }

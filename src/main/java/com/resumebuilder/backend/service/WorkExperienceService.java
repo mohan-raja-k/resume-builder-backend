@@ -20,4 +20,7 @@ public class WorkExperienceService {
     {
         return wer.findAll();
     }
+    public List<WorkExperienceModel> findByUserId(Long userId) {
+        return wer.findByUser_Id(userId);
+    }
 }

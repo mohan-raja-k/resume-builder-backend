@@ -22,4 +22,7 @@ public class ProjectService {
     {
         return ptr.findAll();
     }
+    public List<ProjectModel> findByUserId(Long userId) {
+        return ptr.findByUser_Id(userId);
+    }
 }

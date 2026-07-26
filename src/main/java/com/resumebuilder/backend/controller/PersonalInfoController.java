@@ -22,4 +22,8 @@ public class PersonalInfoController {
     {
         return pis.findAll();
     }
-}
+    @GetMapping({"/user/{userId}"})
+    public PersonalInfoModel getByUserId(@PathVariable Long userId) {
+        return pis.findByUserId(userId);
+    }
+    }

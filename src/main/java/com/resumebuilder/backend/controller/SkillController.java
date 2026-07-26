@@ -22,4 +22,8 @@ public class SkillController {
     public List<SkillModel> getAll() {
         return ss.findAll();
     }
+    @GetMapping({"/user/{userId}"})
+    public List<SkillModel> getByUserId(@PathVariable Long userId) {
+        return ss.findByUserId(userId);
+    }
 }

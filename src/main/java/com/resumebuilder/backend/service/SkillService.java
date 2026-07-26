@@ -21,4 +21,7 @@ public class SkillService {
     {
         return slr.findAll();
     }
+    public List<SkillModel> findByUserId(Long userId) {
+        return slr.findByUser_Id(userId);
+    }
 }

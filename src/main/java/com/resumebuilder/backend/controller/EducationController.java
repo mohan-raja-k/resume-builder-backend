@@ -22,4 +22,9 @@ public class EducationController {
     public List<EducationModel> getAll() {
         return es.findAll();
     }
+    @GetMapping({"/user/{userId}"})
+    public List<EducationModel> getByUserId(@PathVariable Long userId) {
+        return es.findByUserId(userId);
+    }
 }
+/*eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJ0ZXN0QGcuY29tIiwiaWF0IjoxNzg1MDMyODY4LCJleHAiOjE3ODUxMTkyNjh9.cvpBzNDS70eBgHBcBGUgomKa5c3d9jlSah1dt0g1wDTGXeu2bRGs3FaN6KGxDief5o2V-eT2u1RcIc-VZ1zigg*/

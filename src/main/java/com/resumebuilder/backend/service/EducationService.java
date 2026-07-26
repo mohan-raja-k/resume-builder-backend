@@ -19,5 +19,9 @@ public class EducationService {
     public List<EducationModel> findAll()
     {
         return edr.findAll();
+
+    }
+    public List<EducationModel> findByUserId(Long userId) {
+        return edr.findByUser_Id(userId);
     }
 }

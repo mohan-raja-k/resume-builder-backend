@@ -22,4 +22,7 @@ public class PersonalInfoService {
         return pir.findAll();
     }
 
+    public PersonalInfoModel findByUserId(Long userId) {
+        return pir.findByUser_Id(userId);
+    }
 }

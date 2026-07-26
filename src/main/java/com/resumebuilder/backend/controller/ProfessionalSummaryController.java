@@ -22,4 +22,8 @@ public class ProfessionalSummaryController {
     public List<ProfessionalSummaryModel> getAll() {
         return pss.findAll();
     }
+    @GetMapping({"/user/{userId}"})
+    public ProfessionalSummaryModel getByUserId(@PathVariable Long userId) {
+        return pss.findByUserId(userId);
+    }
 }

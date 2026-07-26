@@ -22,4 +22,8 @@ public class ProjectController {
     public List<ProjectModel> getAll() {
         return ps.findAll();
     }
+    @GetMapping({"/user/{userId}"})
+    public List<ProjectModel> getByUserId(@PathVariable Long userId) {
+        return ps.findByUserId(userId);
+    }
 }
